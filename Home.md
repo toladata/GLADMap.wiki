@@ -15,7 +15,7 @@ More details (courtesy SARA SAFAVI) - [http://slides.sarasafavi.com/gdal/#/](htt
 ### Adding/Updating GeoJson for any one country
 If GeoJson exists for your country, then you will have to delete it manually. This is not done by script to avoid delete horrors as update might turn in an empty file. GeoJson files are stored and present at `$PROJECT_HOME/data/*.json`. File format is `{country code}_adm{2/3}.json` example `AFG_adm2.json`. Country code is ISO ALPHA-3 Code. And adm2 and adm3 defines granularity level of map.
 
-1. `cd $PROJECT_HOME/py`
+1. `cd $PROJECT_HOME/app/py`
 2. `python download_and_convert_one.py <country code>`
 
 
@@ -37,7 +37,7 @@ Finished execution
 
 ### Downloading all data and converting them to GeoJson
 
-1. `cd $PROJECT_HOME/py`
+1. `cd $PROJECT_HOME/app/py`
 2. `python download_shape.py` # Downloads and extracts all shape files
 3. `python convert_to_geojson.py` # Uses ogr2ogr for converting files to geojson
 
