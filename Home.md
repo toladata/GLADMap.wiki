@@ -9,9 +9,6 @@ More details (courtesy SARA SAFAVI) - [http://slides.sarasafavi.com/gdal/#/](htt
 ### Visualize any geojson online    
 [http://techslides.com/demos/d3/d3-geo-renderer.html](http://techslides.com/demos/d3/d3-geo-renderer.html)   
 
-### Start web application
-> python -m SimpleHTTPServer 8080
-
 ### Adding/Updating GeoJson for any one country
 If GeoJson exists for your country, then you will have to delete it manually. This is not done by script to avoid delete horrors as update might turn in an empty file. GeoJson files are stored and present at `$PROJECT_HOME/data/*.json`. File format is `{country code}_adm{2/3}.json` example `AFG_adm2.json`. Country code is ISO ALPHA-3 Code. And adm2 and adm3 defines granularity level of map.
 
@@ -63,8 +60,13 @@ Example -
 sudo apt-get install python-pip<br/>
 git clone https://github.com/toladata/GLADMap.git<br/>
 pip install -r requirements.txt<br/>
+unzip app/static/data
 python run.py<br/>
 
 - The server starts running
+- Navigate to http://0.0.0.0:5000/ to see the landing page
+Navigate to http://0.0.0.0:5000/globe to see the globe version 
 
-- Navigate to 45.55.25.49:8000/globe(Web) or 45.55.25.49:8000(Mobile/Web) to see the landing page
+
+
+The project is also hosted at 45.55.25.49:8000/globe(Web) or 45.55.25.49:8000(Mobile/Web) 
