@@ -65,7 +65,7 @@ python run.py<br/>
 
 - The server starts running
 - Navigate to http://0.0.0.0:5000/ to see the landing page
-Navigate to http://0.0.0.0:5000/globe to see the globe version 
+- Navigate to http://0.0.0.0:5000/globe to see the globe version 
 
 
 
