@@ -60,10 +60,10 @@ Example -
 1. Navigate to the intended folder for deployment
 2. Run the following commands:
 
-sudo apt-get install python-pip
-git clone https://github.com/toladata/GLADMap.git
-pip install -r requirements.txt
-python run.py
+sudo apt-get install python-pip<br/>
+git clone https://github.com/toladata/GLADMap.git<br/>
+pip install -r requirements.txt<br/>
+python run.py<br/>
 
 3. The server starts running
 
