@@ -55,3 +55,16 @@ Example -
 **We use git lfs to manage large sized json files. In future we can create a zipped folder for all files and use docker to deploy app**
 
 
+### Instructions to Run/Deploy on server
+
+1. Navigate to the intended folder for deployment
+2. Run the following commands:
+
+sudo apt-get install python-pip
+git clone https://github.com/toladata/GLADMap.git
+pip install -r requirements.txt
+python run.py
+
+3. The server starts running
+
+4. Navigate to 45.55.25.49:8000/globe(Web) or 45.55.25.49:8000(Mobile/Web) to see the landing page
