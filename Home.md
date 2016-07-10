@@ -57,14 +57,14 @@ Example -
 
 ### Instructions to Run/Deploy on server
 
-1. Navigate to the intended folder for deployment
-2. Run the following commands:
+- Navigate to the intended folder for deployment
+- Run the following commands:
 
 sudo apt-get install python-pip<br/>
 git clone https://github.com/toladata/GLADMap.git<br/>
 pip install -r requirements.txt<br/>
 python run.py<br/>
 
-3. The server starts running
+- The server starts running
 
-4. Navigate to 45.55.25.49:8000/globe(Web) or 45.55.25.49:8000(Mobile/Web) to see the landing page
+- Navigate to 45.55.25.49:8000/globe(Web) or 45.55.25.49:8000(Mobile/Web) to see the landing page
