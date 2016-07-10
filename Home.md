@@ -53,3 +53,5 @@ Example -
 2. `python query_geojson.py IND 'Uttar Pradesh' Bijnor Dhampur`   
 
 **We use git lfs to manage large sized json files. In future we can create a zipped folder for all files and use docker to deploy app**
+
+
