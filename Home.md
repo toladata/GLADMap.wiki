@@ -41,5 +41,15 @@ Finished execution
 2. `python download_shape.py` # Downloads and extracts all shape files
 3. `python convert_to_geojson.py` # Uses ogr2ogr for converting files to geojson
 
+### Querying geojson for an area using query_geojson.py
+usage -   
+  python query_geojson.py COUNTRY_ISO_CODE ADM_LEVEL_1 ADM_LEVEL_2 ADM_LEVEL_3   
+  example for Afganistan and Ethopia -   
+  python query_geojson.py AFG Badakhshan Ishkashim   
+  python query_geojson.py ETH 'Afar' 'Afar Zone 1' Afambo   
+      
+Example -   
+1. `cd $PROJECT_HOME/app/py`   
+2. `python query_geojson.py IND 'Uttar Pradesh' Bijnor Dhampur`   
 
 **We use git lfs to manage large sized json files. In future we can create a zipped folder for all files and use docker to deploy app**
