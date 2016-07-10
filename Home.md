@@ -40,3 +40,6 @@ Finished execution
 1. `cd $PROJECT_HOME/py`
 2. `python download_shape.py` # Downloads and extracts all shape files
 3. `python convert_to_geojson.py` # Uses ogr2ogr for converting files to geojson
+
+
+**We use git lfs to manage large sized json files. In future we can create a zipped folder for all files and use docker to deploy app**
